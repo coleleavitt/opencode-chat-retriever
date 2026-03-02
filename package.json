@@ -1,0 +1,30 @@
+{
+  "name": "opencode-chat-retriever",
+  "version": "0.1.0",
+  "description": "OpenCode MCP server for improved chat retrieval - list, read, and search session histories",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "opencode-chat-retriever": "dist/mcp-server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/mcp-server.js",
+    "test": "node --test dist/**/*.test.js"
+  },
+  "keywords": ["opencode", "plugin", "chat", "retrieval", "mcp"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "better-sqlite3": "^11.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
